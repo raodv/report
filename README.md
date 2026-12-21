@@ -14,6 +14,12 @@
 通过百度网盘分享的文件：大屏模板
 链接:https://pan.baidu.com/s/1rkjBiiTpA4DBQdep-uAYzQ?pwd=w3rm提取码:w3rm
 
+## Vue2 版本(新版)
+https://gitee.com/belief-team/DataReport
+
+## Vue3版本
+https://gitee.com/belief-team/DataReport
+
 ## React版本
 #### https://gitee.com/belief-team/DataReport
 ![输入图片说明](report-ui/src/assets/images/user/2ae93917-a5c0-4523-869a-155a2c54d8e7.png)
